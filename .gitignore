@@ -1,0 +1,18 @@
+# Secrets: database connection strings (Neon) and any other env files
+.env
+.env.*
+web/.env*
+
+# Dataset, job files and reports: large, and the review text belongs to the dataset
+data/
+
+# Dependencies and build output
+node_modules/
+web/.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Tools
+.vercel
+web/.vercel
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "name": "review-summariser",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "summarise": "node src/summarise.js",
+    "copy-to-cloud": "node --env-file=.env src/copy-to-cloud.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "pg": "^8.23.1"
+  }
+}
